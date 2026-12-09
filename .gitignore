@@ -1,0 +1,11 @@
+# Entorno virtual: no se sube, se recrea con requirements.txt
+venv/
+
+# Archivos que Python genera solo
+__pycache__/
+*.pyc
+
+# Datos locales de cada máquina
+precios.db
+registro.log
+precios.csv
